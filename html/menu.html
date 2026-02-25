@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Grocery Website Design Tutorial</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+    <!-- font awesome cdn link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="stylesheet" href="../css/cart.css"
+
+</head>
+<body>
+    
+<!-- header section starts  -->
+
+<header class="header">
+    <a href="home.html" class="logo"><i class="fas fa-utensils"></i>HUNGRY MEAL</a>
+
+     <nav class="navbar">
+            <a href="home.html">home</a>
+            <a href="menu.html">menu</a>
+            <a href="#about">about</a>
+            <a href="review.html">review</a>
+        </nav>
+
+    <div class="icons">
+        <i class="fas fa-bars" id="menu-btn"></i>
+        <i class="fas fa-search" id="search-btn"></i>
+            <a href="#" class="fas fa-shopping-cart" id="cart-btn"><span class="m1-0 cart-items">(0)</span></a>
+            <a href="#" class="fas fa-user-circle" id="login-btn"></a>
+     </div>
+     <div class="search-form">
+        <div class="box">
+
+            <input type="text" id="myInput" placeholder="search here..." onkeyup="searchfun()">
+            <label for="search-box" class="fas fa-search"></label>
+        </div>
+        <div class="search-body" id="card">
+            <table class="mytable" id="mytable">
+                <tr>
+                    <th></th>
+                    <th>Item Name</th>
+                    <th>visit</th>
+                </tr>
+                <tr>
+                    <td><img src="../images/pz-1.jpg" width="100%" height="100%"></td>
+                    <td>Gravy Pizza</td>
+                    <td><a href="pizza.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/c-1.jpg" width="100%" height="100%"></td>
+                    <td>Choco Cup Cake</td>
+                    <td><a href="cakes.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/b_1.jpg" width="100%" height="100%"></td>
+                    <td>Aloo Tiki Burger</td>
+                    <td><a href="burgur.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/ic-1.jpg" width="100%" height="100%"></td>
+                    <td>Choco Ice Cream</td>
+                    <td><a href="ice-cream.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/d-1.jpg" width="100%" height="100%"></td>
+                    <td>Blueberry M-Shake</td>
+                    <td><a href="drinks.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/pz-2.jpg" width="100%" height="100%"></td>
+                    <td>Mix Loded Pizza</td>
+                    <td><a href="pizza.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/c-2.jpg" width="100%" height="100%"></td>
+                    <td>Creamy Cup Cake</td>
+                    <td><a href="cakes.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/b_2.jpg" width="100%" height="100%"></td>
+                    <td>Crispy veg Burger</td>
+                    <td><a href="burgur.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/ic-2.jpg" width="100%" height="100%"></td>
+                    <td>Vanilla Ice Cream</td>
+                    <td><a href="ice-cream.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/d-2.jpg" width="100%" height="100%"></td>
+                    <td>Mango M-Shake</td>
+                    <td><a href="drinks.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/pz-3.jpg" width="100%" height="100%"></td>
+                    <td>Veg Cheese Pizza</td>
+                    <td><a href="pizza.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/c-3.jpg" width="100%" height="100%"></td>
+                    <td>Vanila Cup Cake</td>
+                    <td><a href="cakes.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/b_3.jpg" width="100%" height="100%"></td>
+                    <td>Peri-Peri Burger</td>
+                    <td><a href="burgur.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/ic-3.jpg" width="100%" height="100%"></td>
+                    <td>Mango Ice Cream</td>
+                    <td><a href="ice-cream.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/d-3.jpg" width="100%" height="100%"></td>
+                    <td>Strawberry M-Shake</td>
+                    <td><a href="drinks.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/pz-4.jpg" width="100%" height="100%"></td>
+                    <td>Mushroom Pizza</td>
+                    <td><a href="pizza.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/c-4.jpg" width="100%" height="100%"></td>
+                    <td>Berry Cup Cake</td>
+                    <td><a href="cakes.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/b_4.jpg" width="100%" height="100%"></td>
+                    <td>Chicken Burger</td>
+                    <td><a href="burgur.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/ic-4.jpg" width="100%" height="100%"></td>
+                    <td>Pistta Ice Cream</td>
+                    <td><a href="ice-cream.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/d-4.jpg" width="100%" height="100%"></td>
+                    <td>Oreo M-Shake</td>
+                    <td><a href="drinks.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/pz-5.jpg" width="100%" height="100%"></td>
+                    <td>Chicken Pizza</td>
+                    <td><a href="pizza.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/c-5.jpg" width="100%" height="100%"></td>
+                    <td>Red Well Wet Cake</td>
+                    <td><a href="cakes.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/b_5.jpg" width="100%" height="100%"></td>
+                    <td>Mushroom Burger</td>
+                    <td><a href="burgur.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/ic-5.jpg" width="100%" height="100%"></td>
+                    <td>Blueberry Ice Cream</td>
+                    <td><a href="ice-cream.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/d-5.jpg" width="100%" height="100%"></td>
+                    <td>Coconut M-Shake</td>
+                    <td><a href="drinks.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/pz-6.jpg" width="100%" height="100%"></td>
+                    <td>Grill Pizza</td>
+                    <td><a href="pizza.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/c-6.jpg" width="100%" height="100%"></td>
+                    <td>Blue Berry cake</td>
+                    <td><a href="cakes.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/b_6.jpg" width="100%" height="100%"></td>
+                    <td>Maharaja Burger</td>
+                    <td><a href="burgur.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/ic-6.jpg" width="100%" height="100%"></td>
+                    <td>Darkchoco Ice Cream</td>
+                    <td><a href="ice-cream.html" class="btn-11">View</a></td>
+                </tr>
+                <tr>
+                    <td><img src="../images/d-6.jpg" width="100%" height="100%"></td>
+                    <td>Choco M-shake</td>
+                    <td><a href="drinks.html" class="btn-11">View</a></td>
+                </tr>
+            </table>
+
+        </div>
+    </div>
+
+   <div class="shopping-cart">
+        <div class="box">
+            <div class="cart-body">
+
+            </div>
+           
+            
+        </div>
+        <div class="cart-footer">
+            <button type="button" class="btn-close" onclick="closebox()">Close</button>
+            <button type="button" class="btn-close" onclick="clearbox()">Clear Cart</button>
+            <button type="button" class="btn-cart" onclick="gotocart()">Checkout</button>
+          </div>
+    </div> 
+
+     <div class="login-form">
+         <div class="box">
+             <div class="login-body" id="login-body">
+
+             </div>
+         </div>
+     </div>
+
+</header>
+
+<!-- header section ends -->
+<div class="blur"></div>
+<div class="blur1"></div>
+<div class="blur2"></div>
+<div class="blur3"></div>
+
+
+<!-- products section starts  -->
+
+<section class="products" id="products">
+
+    
+    <h1 class="heading"> our <span>products</span> </h1>
+
+    <div class="swiper product-slider">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide box">
+                <a href="burgur.html"><img src="../images/b_1.jpg" alt=""></a>
+                <h3>BURGER</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="drinks.html"><img src="../images/d-1.jpg" alt=""></a>
+                <h3>DRINK</h3>
+            </div>
+            <div class="swiper-slide box">
+                <a href="tea.html">  <img src="../images/ds-1.jpg" alt=""></a>
+                <h3>DISHES</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="pizza.html"><img src="../images/pz-1.jpg" alt=""></a>
+                <h3>PIZZA</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="ice-cream.html"><img src="../images/ic-1.jpg" alt=""></a>
+                <h3>ICE-CREAM</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="burgur.html"><img src="../images/b_3.jpg" alt=""></a>
+                <h3>BURGER</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="drinks.html"><img src="../images/d-3.jpg" alt=""></a>
+                <h3>DRINK</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="pizza.html"><img src="../images/pz-3.jpg" alt=""></a>
+                <h3>PIZZA</h3>
+            </div>
+            <div class="swiper-slide box">
+                <a href="tea.html">  <img src="../images/ds-2.jpg" alt=""></a>
+                <h3>DISHES</h3>
+            </div>
+            <div class="swiper-slide box">
+                <a href="ice-cream.html"><img src="../images/ic-3.jpg" alt=""></a>
+                <h3>ICE-CREAM</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="swiper product-slider">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide box">
+                <a href="pizza.html">  <img src="../images/pz-2.jpg" alt=""></a>
+                <h3>PIZZA</h3>
+               
+            </div>
+            <div class="swiper-slide box">
+                <a href="tea.html">  <img src="../images/ds-4.jpg" alt=""></a>
+                <h3>DISHES</h3>
+            </div>
+            <div class="swiper-slide box">
+                <a href="ice-cream.html">   <img src="../images/ic-2.jpg" alt=""></a>
+                <h3>ICE-CREAM</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="cakes.html">  <img src="../images/c-2.jpg" alt=""></a>
+                <h3>CAKES</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="drinks.html">  <img src="../images/d-2.jpg" alt=""></a>
+                <h3>DRINKS</h3>
+            </div>
+            <div class="swiper-slide box">
+                <a href="pizza.html">  <img src="../images/pz-6.jpg" alt=""></a>
+                <h3>PIZZA</h3>
+               
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="ice-cream.html">  <img src="../images/ic-6.jpg" alt=""></a>
+                <h3>ICE-CREAM</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="cakes.html">   <img src="../images/c-6.jpg" alt=""></a>
+                <h3>CAKES</h3>
+            </div>
+
+            <div class="swiper-slide box">
+                <a href="drinks.html">  <img src="../images/d-6.jpg" alt=""></a>
+                <h3>DRINKS</h3>
+            </div>
+            <div class="swiper-slide box">
+                <a href="tea.html">  <img src="../images/ds-6.jpg" alt=""></a>
+                <h3>DISHES</h3>
+            </div>
+        </div>
+
+    </div>
+
+
+</section>
+
+<!-- products section ends -->
+
+
+    <!------------------------------- footer section  ----------------------------------------------------------->
+
+    <section class="footer">
+
+        <div class="share">
+            <div class="wrapper">
+                <div class="button">
+                    <div class="icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <span>Facebook</span>
+                </div>
+                <div class="button">
+                    <div class="icon">
+                        <i class="fab fa-twitter"></i>
+                    </div>
+                    <span>Twitter</span>
+                </div>
+                <div class="button">
+                    <div class="icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <span>Instagram</span>
+                </div>
+                <div class="button">
+                    <div class="icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <span>Github</span>
+                </div>
+                <div class="button">
+                    <div class="icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <span>YouTube</span>
+                </div>
+            </div>
+        </div>
+
+        <h1 class="credit"> Created By <span> 216040 </span> | all rights reserved! </h1>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+
+<!-- custom js file link  -->
+<script src="../js/menu.js"></script>
+<script src="../js/addtocart.js"></script>
+
+</body>
+</html>

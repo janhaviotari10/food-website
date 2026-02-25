@@ -1,0 +1,268 @@
+:root{
+  --orange:#ff7800;
+  --black:#130f40;
+}
+#menu-btn{
+  display: none;
+}
+.cart-items{
+  position: absolute;
+  top: 10px;
+  color: red;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  width: 34px;
+  height: 34px;
+}
+header .icons a:hover .cart-items{
+  color:black
+}
+.header .search-form{
+  position: absolute;
+  top:110%; right:-110%;
+  width: 50rem;
+  height:5rem;
+  background: #fff;
+  border-radius: .5rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  box-shadow: var(--box-shadow);
+}
+
+.header .search-form.active{
+  right:2rem;
+  transition: .4s linear;
+}
+
+
+
+.header .search-form input{
+  height:100%;
+  width:100%;
+  background: none;
+  text-transform: none;
+  font-size: 1.6rem;
+  color:var(--black);
+  padding:0 1.5rem;
+}
+
+.header .search-form label{
+  font-size: 2.2rem;
+  padding-right: 1.5rem;
+  color:var(--black);
+  cursor: pointer;
+}
+
+.header .search-form label:hover{
+  color:var(--orange);
+}
+
+.shopping-cart{
+  display: flex;
+  flex-wrap: wrap;
+  gap:1.5rem;
+}
+.shopping-cart .box{
+  display: flex;
+  border: 2px solid black;
+  align-items: center;
+  gap:1rem;
+  position: relative;
+  margin:1rem 0;
+  font-size: 1.5rem;
+}
+
+
+.shopping-cart .box td{
+  border: 2px solid rgb(77, 50, 85);
+  width: 15rem;
+  height: 20rem;
+  text-align: center;
+}
+.shopping-cart .box .td1{
+  width: 30rem;
+}
+
+
+.shopping-cart .box .fa-plus-circle,
+.shopping-cart .box .fa-minus-circle{
+  font-size: 2rem;
+  padding: 3px ;
+  cursor: pointer;
+  color: black;
+ } 
+ 
+.shopping-cart .box .fa-trash{
+  font-size: 2rem;
+  cursor: pointer;
+  color:var(--light-color);
+  transform: translateY(-50%);
+}
+
+.shopping-cart .box .fa-trash:hover{
+  color: red;
+}
+
+.btn-close{
+  margin-top: 1rem;
+  display: inline-block;
+  padding:.8rem 3rem;
+  font-size: 1.7rem;
+  border-radius: .5rem;
+  border:.2rem solid var(--black);
+  color:var(--black);
+  cursor: pointer;
+  background: none;
+}
+
+.btn-close:hover{
+  background: var(--orange);
+  color:#fff;
+}
+
+.btn-cart{
+  margin-top: 1rem;
+  display: inline-block;
+  padding:.8rem 3rem;
+  font-size: 1.7rem;
+  border-radius: .5rem;
+  border:.2rem solid var(--black);
+  color:var(--black);
+  cursor: pointer;
+  background: none;
+}
+
+.btn-cart:hover{
+  background: var(--orange);
+  color:#fff;
+}
+
+
+
+.header .login-form{
+  position: absolute;
+  top:110%; right:-110%;
+  width:35rem;
+  box-shadow: var(--box-shadow);
+  padding:2rem;
+  border-radius: .5rem;
+  background: #fff;
+  text-align: center;
+}
+
+.header .login-form.active{
+  right:2rem;
+  transition: .4s linear;
+}
+
+.header .login-form h3{
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+.header .login-form .box{
+  width: 100%;
+  margin:.7rem 0;
+  background:#eee;
+  border-radius: .5rem;
+  padding:1rem;
+  font-size: 1.6rem;
+  color:var(--black);
+  text-transform: none;
+}
+
+.header .login-form p{
+  font-size: 1.4rem;
+  padding:.5rem 0;
+  color:var(--light-color);
+}
+
+.header .login-form p a{
+  color:var(--orange);
+  text-decoration: underline;
+}
+
+
+
+.blur{
+  position: fixed;
+  height:100%; width:100%;
+  z-index: 200;
+  background:rgba(0,0,0,.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:0 1rem;
+  visibility: hidden;
+}
+.blur.active{
+  visibility: visible;
+}
+.blur1{
+position: fixed;
+height:100%; width:100%;
+z-index: 200;
+background:rgba(0,0,0,.8);
+display: flex;
+align-items: center;
+justify-content: center;
+padding:0 1rem;
+visibility: hidden;
+}
+.blur1.active{
+visibility: visible;
+}
+.blur2{
+position: fixed;
+height:100%; width:100%;
+z-index: 200;
+background:rgba(0,0,0,.8);
+display: flex;
+align-items: center;
+justify-content: center;
+padding:0 1rem;
+visibility: hidden;
+}
+.blur2.active{
+visibility: visible;
+}
+.blur3{
+position: fixed;
+height:100%; width:100%;
+z-index: 200;
+background:rgba(0,0,0,.8);
+display: flex;
+align-items: center;
+justify-content: center;
+padding:0 1rem;
+visibility: hidden;
+}
+.blur3.active{
+visibility: visible;
+}
+/*----------------------------------------------------------------------------------------------------------*/
+
+
+@media(max-width:991px){
+  #menu-btn{
+    display: inline-block;
+}
+    html{
+      font-size: 55%;
+    }
+  
+    header{
+      padding:2rem;
+    }
+  
+    section{
+      padding:2rem;
+    }
+    .shopping-cart .box td{
+      width: 10rem;
+      height: 10rem;
+    }
+
+}
